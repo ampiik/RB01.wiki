@@ -1,9 +1,9 @@
-Ausschalten. Verantwortung für meinen Geist. Stattdessen Powermantra und tgl. 15km Run, Climb Hard, 500Pullups, Front Lever. Lächeln. Dag Aabye, mein Wohlstand liegt in mir.
+**Ausschalten. Verantwortung für meinen Geist. Stattdessen Powermantra und tgl. 15km Run, Climb Hard, 500Pullups, Front Lever. Lächeln. Dag Aabye, mein Wohlstand liegt in mir.**
 
 
 GarminWorkout: nonstop ich bin stark und gesund, athlet, mein herz stark und gesund, mein Körper unendl stark und gesund, ich bin tief entspannt, fröhlich, gelassen, lächle, und mit Gott,. ich laufe tgl. 15km und mach FL, pSq und Climb Hard. TiefsummTesto, Spazieren mit positiven Resilienzgedanken (in Gott & Cooldown&Easy, "deep slow relax atme lächle". Mach dich locker. Bist Kind Gottes. Und: viel mehr Mut sozialkontakte, besseres Bild von mir selbst visualisieren, täglich ue rausgehen, nur da finde ich Freiheit und Ruhe und auf Bänkchen oder in den Weinbergen meine Sozialkontakte (WhatsApp etc), mehr Gott bitten und beten, um Linderung, Heilung, Geborgenheit, Badass, Gl. vom Verl. Sohn, Viel mehr beten > Weinberg Leben besprechen , mehr Hilfe, Erkenntnisse und Führung erbitten, Geborgenheit und Heilsein erbitten ...
 
-Stattdessen Folge Simpsons oder unbeschädigt auf Rathaustreppe sitzen ... or even The Walking Dead ist besser
+_**Stattdessen Folge Simpsons oder unbeschädigt auf Rathaustreppe sitzen ... or even The Walking Dead ist besser**_
 
 TÖDLICH NEGATIV (Gunnar Kaiser) verengt Brust, Depression, Hilflosigkeit, Ärger, Verzweiflung, Psychose und ÄNDERT NICHTS, GOTT LÄSST ZU, WEIL TRAININGSPLANET UND MIND OVER MATTER. Meine Lektion: mich davor schützen, meine Psyche & Leben
 

@@ -1,0 +1,10 @@
+Ausschalten. Verantwortung für meinen Geist. Stattdessen Powermantra und tgl. 15km Run, Climb Hard, 500Pullups, Front Lever. Lächeln. Dag Aabye, mein Wohlstand liegt in mir.
+
+
+GarminWorkout: nonstop ich bin stark und gesund, athlet, mein herz stark und gesund, mein Körper unendl stark und gesund, ich bin tief entspannt, fröhlich, gelassen, lächle, und mit Gott,. ich laufe tgl. 15km und mach FL, pSq und Climb Hard. TiefsummTesto, Spazieren mit positiven Resilienzgedanken (in Gott & Cooldown&Easy, "deep slow relax atme lächle". Mach dich locker. Bist Kind Gottes. Und: viel mehr Mut sozialkontakte, besseres Bild von mir selbst visualisieren, täglich ue rausgehen, nur da finde ich Freiheit und Ruhe und auf Bänkchen oder in den Weinbergen meine Sozialkontakte (WhatsApp etc), mehr Gott bitten und beten, um Linderung, Heilung, Geborgenheit, Badass, Gl. vom Verl. Sohn, Viel mehr beten > Weinberg Leben besprechen , mehr Hilfe, Erkenntnisse und Führung erbitten, Geborgenheit und Heilsein erbitten ...
+
+Stattdessen Folge Simpsons oder unbeschädigt auf Rathaustreppe sitzen ... or even The Walking Dead ist besser
+
+TÖDLICH NEGATIV (Gunnar Kaiser) verengt Brust, Depression, Hilflosigkeit, Ärger, Verzweiflung, Psychose und ÄNDERT NICHTS, GOTT LÄSST ZU, WEIL TRAININGSPLANET UND MIND OVER MATTER. Meine Lektion: mich davor schützen, meine Psyche & Leben
+
+Arschlecken Antikrebs Wernerism Lachen Frei. Gnade für mich (und alle) und gutbis. Mich nicht drum scheren, ob mich wer mag oder ich ihn. Detached Spass und Lachen Frei. Nix mehr Angst, Eingeschüchtert ... Niemals mehr aufregen über Unrecht und irrsinnigkeit. Das System wird von arschlöchern betrieben das weiß ich hinreichend und um gesund zu bleiben denke ich negative Gedanken nicht mehr Punkt sobald ich mich über ein Unrecht aufregen könnte: denken: ich denke über diesen Sachverhalt nicht länger nach und sofort was schönes denken (z.B. dass AOK Beitrag höher ist als GruSi für gesunde Ernährung, als würde gesundheit in Medikamenten liegen. Und ALLES von Habitkit noch in das Workout
